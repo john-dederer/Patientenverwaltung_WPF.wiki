@@ -2,6 +2,30 @@ Um SVG icons in XAML zu konvertieren sind folgende Schritte notwendig:
 
 [Inkscape](https://inkscape.org/de/) öffnen:
 
+* SVG Datei öffen.
+* Speichern unter
+
+![Speichern_unter](https://raw.githubusercontent.com/john-dederer/Patientenverwaltung_WPF/master/Documentation/pictures/Inkscape_Save_As.png)
+
+* Speichern als XAML
+
+![Save_as_XAML](https://raw.githubusercontent.com/john-dederer/Patientenverwaltung_WPF/master/Documentation/pictures/Inkscape_Save_As_XAML.png)
+
+* Silverlight Kompatibilität markieren
+
+![Silverlight_Compatible](https://raw.githubusercontent.com/john-dederer/Patientenverwaltung_WPF/master/Documentation/pictures/Inkscape_Save_As_XAML_Silverlight_Compatible.png)
+
+* Jetzt in Visual Studio (oder auch Blend) die XAML Datei hinzufügen
+
+![Add_to_IDE](https://raw.githubusercontent.com/john-dederer/Patientenverwaltung_WPF/master/Documentation/pictures/Inkscape_Add_to_IDE.png)
+
+* Hier müssen jetzt nicht bekannte Tags entfernt werden. Bei mir war noch der Fall, dass die Strokecolor(Linienfarbe) immer undefined war. Diese einfach auf die gewollte Farbe setzen.
+
+![Remove_unwanted_Tags](https://raw.githubusercontent.com/john-dederer/Patientenverwaltung_WPF/master/Documentation/pictures/Inkscape_Remove_Unneeded_Tags_And_Define_Color.png)
+
+![Finished_XAML](https://raw.githubusercontent.com/john-dederer/Patientenverwaltung_WPF/master/Documentation/pictures/Inkscape_Finished_XAML.png)
+
+
 
 Jetzt kann man das fertige XAML in seiner WPF-Anwendung verwenden.
 
